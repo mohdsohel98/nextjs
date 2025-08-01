@@ -1,0 +1,44 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Full-Stack Web Development",
+      "slug": "full-stack-web-development",
+      "description": "Master HTML, CSS, JavaScript, React, Node.js, and databases to build full-stack applications.",
+      "price": 149.99,
+      "instructor": "Jane Smith",
+      "isFeatured": true,
+      "image": "/courses/fullstack.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Introduction to Python Programming",
+      "slug": "intro-to-python",
+      "description": "Get started with Python programming – from syntax and functions to basic projects and scripting.",
+      "price": 89.99,
+      "instructor": "David Lee",
+      "isFeatured": false,
+      "image": "/courses/python.jpg"
+    },
+    {
+      "id": 3,
+      "title": "DevOps Fundamentals",
+      "slug": "devops-fundamentals",
+      "description": "Learn CI/CD, Docker, Kubernetes, and cloud deployment strategies with hands-on labs.",
+      "price": 129.99,
+      "instructor": "Sara Johnson",
+      "isFeatured": true,
+      "image": "/courses/devops.jpg"
+    },
+    {
+      "id": 4,
+      "title": "AI & Machine Learning Essentials",
+      "slug": "ai-machine-learning",
+      "description": "Understand ML concepts, Python libraries, and build your first AI models with TensorFlow.",
+      "price": 159.99,
+      "instructor": "Ankit Verma",
+      "isFeatured": false,
+      "image": "/courses/ai.jpg"
+    }
+  ]
+}
